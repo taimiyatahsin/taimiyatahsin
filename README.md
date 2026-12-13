@@ -1,26 +1,32 @@
 # Taimiya Tahsin
 
-Developer focused on building practical Android and web applications with an emphasis on usability, thoughtful design and reliable functionality.
+Developer building Android and web projects with a focus on practical functionality, clear interfaces and reliable user experiences.
 
 ## Profile
 
-- **Location:** Bangladesh
-- **Focus areas:** Android development, web development and user experience
-- **Interests:** Software engineering, applied AI, open source and digital product development
+Based in Bangladesh. Interested in software engineering, Android development, web development, applied AI and open-source projects.
 
 ## Selected Projects
 
-- [MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard) — A native Android keyboard project focused on a smooth and accessible typing experience.
-- [CozyDesk](https://github.com/taimiyatahsin/cozydesk) — A cozy productivity and study companion designed to support focused work.
-- [NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store) — A web-based resource hub for organizing and sharing study materials.
+- **[MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)** — Native Android keyboard focused on language input, typing usability and customization.
+- **[CozyDesk](https://github.com/taimiyatahsin/cozydesk)** — A productivity and study companion with a calm, practical interface.
+- **[NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)** — A web resource for organizing and sharing course notes and study materials.
 
-## Technologies & Tools
+## Technologies
 
-C · C++ · Python · HTML · Git · GitHub
+C · C++ · Python · HTML · CSS · JavaScript · Git · GitHub · Android
+
+## Portfolio
+
+[Visit my portfolio](https://taimiyatahsin.github.io/)
 
 ## Connect
 
-- [LinkedIn](https://bd.linkedin.com/in/taimiyatahsin)
+- [GitHub](https://github.com/taimiyatahsin)
+- [LinkedIn](https://www.linkedin.com/in/taimiyatahsin/)
 - [ORCID](https://orcid.org/0009-0007-9107-0176)
 - [CodePen](https://codepen.io/taimiyatahsin)
+- [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social)
+- [Tumblr](https://www.tumblr.com/mewmelody)
+- [Reddit](https://www.reddit.com/user/Mew_Melody/)
 - [Email](mailto:taimiyatahsin1@gmail.com)
