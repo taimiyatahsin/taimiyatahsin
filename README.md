@@ -1,16 +1,16 @@
 # Taimiya Tahsin
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=F472B6&center=true&vCenter=true&width=620&lines=Android+%26+Web+Developer;Building+Practical+Software;Open-Source+Contributor" alt="Android and web developer · Building practical software · Open-source contributor" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=F472B6&center=true&vCenter=true&width=620&lines=Android+Apps;Web+Projects;Open-Source+Work" alt="Android apps · Web projects · Open-source work" />
 </p>
 
-Developer focused on building practical Android and web applications with thoughtful interfaces, reliable functionality and maintainable code.
+I work on Android applications and web projects. My focus is clear interfaces, useful features and code that is straightforward to maintain.
 
 ## Selected Projects
 
-- **[MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)** — A native Android keyboard focused on language input, typing usability and customization.
-- **[CozyDesk](https://github.com/taimiyatahsin/cozydesk)** — A productivity companion designed around focused work and a calm user experience.
-- **[NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)** — A web platform for organizing and sharing course notes and study resources.
+- **[MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)** — A native Android keyboard project with language input and theme customization.
+- **[CozyDesk](https://github.com/taimiyatahsin/cozydesk)** — A browser-based productivity companion with study tools and a customizable workspace.
+- **[NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)** — A student resource website for browsing course notes and study materials.
 
 ## Technologies
 
