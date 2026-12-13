@@ -1,28 +1,20 @@
 # Taimiya Tahsin
 
-Computer Science and Engineering undergraduate student in Bangladesh. I’m building practical projects while strengthening my programming fundamentals and exploring software development.
+Developer focused on building practical Android and web applications with an emphasis on usability, thoughtful design and reliable functionality.
 
-## About
+## Profile
 
-- **Field:** Computer Science and Engineering
 - **Location:** Bangladesh
-- **Current focus:** Programming fundamentals and practical software projects
-- **Interests:** Software engineering, web development, artificial intelligence, research and open source
-
-## Currently Learning
-
-- C and C++
-- Python
-- HTML and web fundamentals
-- Git and GitHub
+- **Focus areas:** Android development, web development and user experience
+- **Interests:** Software engineering, applied AI, open source and digital product development
 
 ## Selected Projects
 
-- [MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard) — An Android keyboard project focused on a native typing experience.
-- [CozyDesk](https://github.com/taimiyatahsin/cozydesk) — A productivity and study companion.
-- [NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store) — A student resource project for CSE study materials.
+- [MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard) — A native Android keyboard project focused on a smooth and accessible typing experience.
+- [CozyDesk](https://github.com/taimiyatahsin/cozydesk) — A cozy productivity and study companion designed to support focused work.
+- [NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store) — A web-based resource hub for organizing and sharing study materials.
 
-## Technologies
+## Technologies & Tools
 
 C · C++ · Python · HTML · Git · GitHub
 
