@@ -1,32 +1,27 @@
 # Taimiya Tahsin
 
-Developer building Android and web projects with a focus on practical functionality, clear interfaces and reliable user experiences.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=4F8FF7&center=true&vCenter=true&width=620&lines=Android+%26+Web+Developer;Building+Practical+Software;Open-Source+Contributor" alt="Android and web developer · Building practical software · Open-source contributor" />
+</p>
 
-## Profile
-
-Based in Bangladesh. Interested in software engineering, Android development, web development, applied AI and open-source projects.
+Developer focused on building practical Android and web applications with thoughtful interfaces, reliable functionality and maintainable code.
 
 ## Selected Projects
 
-- **[MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)** — Native Android keyboard focused on language input, typing usability and customization.
-- **[CozyDesk](https://github.com/taimiyatahsin/cozydesk)** — A productivity and study companion with a calm, practical interface.
-- **[NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)** — A web resource for organizing and sharing course notes and study materials.
+- **[MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)** — A native Android keyboard focused on language input, typing usability and customization.
+- **[CozyDesk](https://github.com/taimiyatahsin/cozydesk)** — A productivity companion designed around focused work and a calm user experience.
+- **[NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)** — A web platform for organizing and sharing course notes and study resources.
 
 ## Technologies
 
-C · C++ · Python · HTML · CSS · JavaScript · Git · GitHub · Android
+**Languages:** C · C++ · Python · JavaScript  
+**Web:** HTML · CSS  
+**Tools:** Git · GitHub · Android
 
 ## Portfolio
 
-[Visit my portfolio](https://taimiyatahsin.github.io/)
+[taimiyatahsin.github.io](https://taimiyatahsin.github.io/)
 
 ## Connect
 
-- [GitHub](https://github.com/taimiyatahsin)
-- [LinkedIn](https://www.linkedin.com/in/taimiyatahsin/)
-- [ORCID](https://orcid.org/0009-0007-9107-0176)
-- [CodePen](https://codepen.io/taimiyatahsin)
-- [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social)
-- [Tumblr](https://www.tumblr.com/mewmelody)
-- [Reddit](https://www.reddit.com/user/mewmelody/)
-- [Email](mailto:taimiyatahsin1@gmail.com)
+[GitHub](https://github.com/taimiyatahsin) · [LinkedIn](https://www.linkedin.com/in/taimiyatahsin/) · [ORCID](https://orcid.org/0009-0007-9107-0176) · [CodePen](https://codepen.io/taimiyatahsin) · [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social) · [Tumblr](https://www.tumblr.com/mewmelody) · [Reddit](https://www.reddit.com/user/mewmelody/) · [Email](mailto:taimiyatahsin1@gmail.com)
