@@ -1,7 +1,7 @@
 # Taimiya Tahsin
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=4F8FF7&center=true&vCenter=true&width=620&lines=Android+%26+Web+Developer;Building+Practical+Software;Open-Source+Contributor" alt="Android and web developer · Building practical software · Open-source contributor" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=F472B6&center=true&vCenter=true&width=620&lines=Android+%26+Web+Developer;Building+Practical+Software;Open-Source+Contributor" alt="Android and web developer · Building practical software · Open-source contributor" />
 </p>
 
 Developer focused on building practical Android and web applications with thoughtful interfaces, reliable functionality and maintainable code.
