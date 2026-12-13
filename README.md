@@ -28,5 +28,5 @@ C · C++ · Python · HTML · CSS · JavaScript · Git · GitHub · Android
 - [CodePen](https://codepen.io/taimiyatahsin)
 - [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social)
 - [Tumblr](https://www.tumblr.com/mewmelody)
-- [Reddit](https://www.reddit.com/user/Mew_Melody/)
+- [Reddit](https://www.reddit.com/user/mewmelody/)
 - [Email](mailto:taimiyatahsin1@gmail.com)
