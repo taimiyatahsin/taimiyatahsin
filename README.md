@@ -24,4 +24,13 @@ Developer focused on building practical Android and web applications with though
 
 ## Connect
 
-[GitHub](https://github.com/taimiyatahsin) · [LinkedIn](https://www.linkedin.com/in/taimiyatahsin/) · [ORCID](https://orcid.org/0009-0007-9107-0176) · [CodePen](https://codepen.io/taimiyatahsin) · [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social) · [Tumblr](https://www.tumblr.com/mewmelody) · [Reddit](https://www.reddit.com/user/mewmelody/) · [Email](mailto:taimiyatahsin1@gmail.com)
+<p align="center">
+  <a href="https://github.com/taimiyatahsin" title="GitHub"><img src="https://cdn.simpleicons.org/github/F472B6" alt="GitHub" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/taimiyatahsin/" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/F472B6" alt="LinkedIn" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0007-9107-0176" title="ORCID"><img src="https://cdn.simpleicons.org/orcid/F472B6" alt="ORCID" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://codepen.io/taimiyatahsin" title="CodePen"><img src="https://cdn.simpleicons.org/codepen/F472B6" alt="CodePen" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://bsky.app/profile/taimiyatahsin.bsky.social" title="Bluesky"><img src="https://cdn.simpleicons.org/bluesky/F472B6" alt="Bluesky" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://www.tumblr.com/mewmelody" title="Tumblr"><img src="https://cdn.simpleicons.org/tumblr/F472B6" alt="Tumblr" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://www.reddit.com/user/mewmelody/" title="Reddit"><img src="https://cdn.simpleicons.org/reddit/F472B6" alt="Reddit" height="28" /></a>&nbsp;&nbsp;
+  <a href="mailto:taimiyatahsin1@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/F472B6" alt="Email" height="28" /></a>
+</p>
