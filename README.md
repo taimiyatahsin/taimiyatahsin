@@ -1,12 +1,5 @@
 # Taimiya Tahsin
 
-## Projects
-
-- [MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)
-- [CozyDesk](https://github.com/taimiyatahsin/cozydesk)
-- [NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)
-- [Portfolio](https://taimiyatahsin-portfolio.pages.dev/)
-
 ## Connect with me
 
 <p>
