@@ -1,5 +1,7 @@
 # Taimiya Tahsin
 
+<p align="center"><img src="https://media1.tenor.com/m/Qp_tKrcrdj8AAAAC/maire-the-aristocats.gif" width="220" alt="Marie the Aristocats saying hello" /></p>
+
 ## Connect with me
 
 <p>
