@@ -1,23 +1,19 @@
 # Taimiya Tahsin
 
-CSE student in Dhaka, Bangladesh. I build web projects and Android apps,
-and I'm interested in AI and machine learning.
-
-Currently learning web development properly — CSS and JavaScript first,
-then React.
-
 ## Projects
 
-- **[MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)** — offline Android keyboard with English, Bangla phonetic, and direct Bangla modes. Kotlin.
-- **[CozyDesk](https://github.com/taimiyatahsin/cozydesk)** — desktop companion with tasks, notes, a timer, and study tools. JavaScript.
-- **[NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)** — free CSE notes and study resources for students.
+- [MoonMew Keyboard](https://github.com/taimiyatahsin/MoonMew-Keyboard)
+- [CozyDesk](https://github.com/taimiyatahsin/cozydesk)
+- [NU CSE Notes Store](https://github.com/taimiyatahsin/nu-cse-notes-store)
+- [Portfolio](https://taimiyatahsin-portfolio.pages.dev/)
 
-## I use
+## Connect with me
 
-C, C++, Python, JavaScript, Kotlin, HTML, CSS, Git, VS Code, Cloudflare.
-
-## Links
-
-- Portfolio: https://taimiyatahsin-portfolio.pages.dev/
-- LinkedIn: https://www.linkedin.com/in/taimiyatahsin/
-- Email: taimiyatahsin1@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/taimiyatahsin/)
+- [GitHub](https://github.com/taimiyatahsin)
+- [CodePen](https://codepen.io/taimiyatahsin)
+- [ORCID](https://orcid.org/0009-0007-9107-0176)
+- [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social)
+- [Tumblr](https://www.tumblr.com/mewmelody)
+- [Reddit](https://www.reddit.com/user/mewmelody/)
+- [Email](mailto:taimiyatahsin1@gmail.com)
