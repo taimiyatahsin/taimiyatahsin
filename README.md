@@ -15,5 +15,4 @@
 - [ORCID](https://orcid.org/0009-0007-9107-0176)
 - [Bluesky](https://bsky.app/profile/taimiyatahsin.bsky.social)
 - [Tumblr](https://www.tumblr.com/mewmelody)
-- [Reddit](https://www.reddit.com/user/mewmelody/)
 - [Email](mailto:taimiyatahsin1@gmail.com)
